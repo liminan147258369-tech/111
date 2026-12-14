@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "顾氏的应用库.apk",
+   "size": "0.9 MB",
+   "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NgeTbIiGQohGn8x85F4cJ69MnWf",
+   "star": true,
+   "at": 0
+  },
+  {
+   "name": "云析.apk",
+   "size": "6.1 MB",
+   "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QtStblhAvoba3bx42wgcFusen6e",
+   "star": true,
+   "at": 0
+  },
+  {
+   "name": "Octohide VPN.apk",
+   "size": "33.1 MB",
+   "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JHsDbpThcoCWT8x7t9ScLhvVnhd",
+   "star": false,
+   "at": 0
+  },
+  {
+   "name": "Null VPN.apk",
+   "size": "12.0 MB",
+   "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HcHpbwMI4ofH9uxMlE4coOZAn3e",
+   "star": false,
+   "at": 0
+  }
+ ],
+ "site": {
+  "title": "顾氏的应用库",
+  "sub": "这里放我自己整理的安装包，点开就能直接下载，没有广告，也没有多余跳转。",
+  "notice": "",
+  "banner": ""
+ },
+ "updated": 1797212630445
+}

@@ -7,9 +7,10 @@
    "star": false,
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XEnwblYkWoR49Vxzjwdcqwj8nuc",
-   "tag": "其他",
+   "tag": "工具",
    "mirror": "",
-   "lock": ""
+   "lock": "",
+   "vip": 0
   },
   {
    "name": "MT管理器.apk",
@@ -18,9 +19,10 @@
    "star": false,
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NH3Zbp8sLoKHcfxpb4ecEWPPnL8",
-   "tag": "其他",
+   "tag": "系统",
    "mirror": "",
-   "lock": ""
+   "lock": "",
+   "vip": 0
   },
   {
    "name": "云析.apk",
@@ -31,7 +33,8 @@
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/So0Db5EVaoWzZTxnBwOcE0zPn9g",
    "tag": "其他",
    "mirror": "",
-   "lock": ""
+   "lock": "",
+   "vip": 0
   }
  ],
  "site": {
@@ -51,5 +54,10 @@
  "a": "1dm8hup",
  "u": [],
  "r": 1,
- "updated": 1797221619558
+ "vip": {
+  "on": 1,
+  "days": 30,
+  "price": "9.9"
+ },
+ "updated": 1797222308281
 }

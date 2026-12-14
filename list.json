@@ -1,9 +1,9 @@
 {
  "items": [
   {
-   "name": "顾氏的应用库.apk",
+   "name": "故事软件库.apk",
    "size": "1.2 MB",
-   "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FT5SbtqQkoLeZXxuCEUcTiTZnDb",
+   "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/I5qbbqObBomYc2xOUqfcrakHnsc",
    "star": true,
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XEnwblYkWoR49Vxzjwdcqwj8nuc",
@@ -35,7 +35,7 @@
   }
  ],
  "site": {
-  "title": "顾氏的应用库",
+  "title": "故事软件库",
   "sub": "这里放我自己整理的安装包，点开就能直接下载，没有广告，也没有多余跳转。",
   "notice": "① 点任意应用即可直接下载，安装时若提示“禁止安装未知来源”，按提示允许就行；② 「全部」页顶部能按分类筛选、切换排序，长按条目可以复制链接或走备用下载；③ 页面内容更新不需要重装 App，下拉刷新就有了；只有 App 本身升级时才需要重新装一次，最新安装包永远是列表第一项；④ 想要什么软件、装不上，去「设置 → 联系我」告诉我。",
   "banner": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RbAublUDXoIayAxcRsycXcpbn3e"
@@ -43,6 +43,6 @@
  "p": "1t0bl2c",
  "a": "1t0bl2c",
  "u": [],
- "r": 1,
- "updated": 1797219214476
+ "r": 0,
+ "updated": 1797219650436
 }

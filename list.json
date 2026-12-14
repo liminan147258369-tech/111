@@ -8,7 +8,8 @@
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XEnwblYkWoR49Vxzjwdcqwj8nuc",
    "tag": "其他",
-   "mirror": ""
+   "mirror": "",
+   "lock": ""
   },
   {
    "name": "MT管理器.apk",
@@ -18,7 +19,8 @@
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NH3Zbp8sLoKHcfxpb4ecEWPPnL8",
    "tag": "其他",
-   "mirror": ""
+   "mirror": "",
+   "lock": ""
   },
   {
    "name": "云析.apk",
@@ -28,7 +30,8 @@
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/So0Db5EVaoWzZTxnBwOcE0zPn9g",
    "tag": "其他",
-   "mirror": ""
+   "mirror": "",
+   "lock": ""
   }
  ],
  "site": {
@@ -37,5 +40,7 @@
   "notice": "① 点任意应用即可直接下载，安装时若提示“禁止安装未知来源”，按提示允许就行；② 「全部」页顶部能按分类筛选、切换排序，长按条目可以复制链接或走备用下载；③ 页面内容更新不需要重装 App，下拉刷新就有了；只有 App 本身升级时才需要重新装一次，最新安装包永远是列表第一项；④ 想要什么软件、装不上，去「设置 → 联系我」告诉我。",
   "banner": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RbAublUDXoIayAxcRsycXcpbn3e"
  },
- "updated": 1797217403413
+ "p": "1t0bl2c",
+ "a": "1t0bl2c",
+ "updated": 1797217895113
 }

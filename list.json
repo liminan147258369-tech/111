@@ -3,8 +3,8 @@
   {
    "name": "顾氏的应用库.apk",
    "size": "1.2 MB",
-   "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JueubmDF0oaSRExl7XKc47CSnSf",
-   "star": true,
+   "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FT5SbtqQkoLeZXxuCEUcTiTZnDb",
+   "star": false,
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XEnwblYkWoR49Vxzjwdcqwj8nuc",
    "tag": "其他",
@@ -24,7 +24,7 @@
    "name": "云析.apk",
    "size": "6.1 MB",
    "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QtStblhAvoba3bx42wgcFusen6e",
-   "star": true,
+   "star": false,
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/So0Db5EVaoWzZTxnBwOcE0zPn9g",
    "tag": "其他",
@@ -37,5 +37,5 @@
   "notice": "",
   "banner": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RbAublUDXoIayAxcRsycXcpbn3e"
  },
- "updated": 1797216273905
+ "updated": 1797216866289
 }

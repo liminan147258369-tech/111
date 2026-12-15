@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "name": "V2VPN.apk",
+   "size": "8.7 MB",
+   "url": "https://github.com/liminan147258369-tech/111/releases/download/apk-1797317328951/V2VPN.apk",
+   "star": false,
+   "at": 1797317336493,
+   "icon": "",
+   "tag": "其他",
+   "mirror": "",
+   "lock": "",
+   "vip": 0
+  },
+  {
    "name": "飞机.apk",
    "size": "36.9 MB",
    "url": "https://github.com/liminan147258369-tech/111/releases/download/apk-1797227577072/Telegram.apk",
@@ -88,5 +100,5 @@
   "note": ""
  },
  "disk": [],
- "updated": 1797314818332
+ "updated": 1797317336510
 }

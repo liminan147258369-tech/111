@@ -101,7 +101,13 @@
   "title": "故事软件库",
   "sub": "这里放我自己整理的安装包，点开就能直接下载，没有广告，也没有多余跳转。",
   "notice": "① 点任意应用即可直接下载，安装时若提示“禁止安装未知来源”，按提示允许就行；② 「全部」页顶部能按分类筛选、切换排序，长按条目可以复制链接或走备用下载；③ 页面内容更新不需要重装 App，下拉刷新就有了；只有 App 本身升级时才需要重新装一次，最新安装包永远是列表第一项；④ 想要什么软件、装不上，去「设置 → 联系我」告诉我。",
-  "banner": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KzqnblHyxoI1VOxXpzVcCDhhnLd"
+  "banner": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KzqnblHyxoI1VOxXpzVcCDhhnLd",
+  "lines": [],
+  "colors": {
+   "t": "#00ffff",
+   "s": "#ffff00",
+   "a": "#00ffff"
+  }
  },
  "contact": {
   "name": "故事",
@@ -172,5 +178,5 @@
   "v": "小智"
  },
  "adm": [],
- "updated": 1797348203741
+ "updated": 1797349543400
 }

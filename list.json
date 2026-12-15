@@ -37,18 +37,6 @@
    "vip": 0
   },
   {
-   "name": "MT管理器.apk",
-   "size": "37.9 MB",
-   "url": "https://github.com/liminan147258369-tech/111/releases/download/apk-1797213236581/MT.apk",
-   "star": false,
-   "at": 0,
-   "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NH3Zbp8sLoKHcfxpb4ecEWPPnL8",
-   "tag": "系统",
-   "mirror": "",
-   "lock": "",
-   "vip": 0
-  },
-  {
    "name": "云析.apk",
    "size": "6.1 MB",
    "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QtStblhAvoba3bx42wgcFusen6e",
@@ -56,18 +44,6 @@
    "at": 0,
    "icon": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/So0Db5EVaoWzZTxnBwOcE0zPn9g",
    "tag": "其他",
-   "mirror": "",
-   "lock": "",
-   "vip": 0
-  },
-  {
-   "name": "4399游戏盒.apk",
-   "size": "67.4 MB",
-   "url": "https://github.com/liminan147258369-tech/111/releases/download/apk-1797305402465/4399.apk",
-   "star": false,
-   "at": 1797305424453,
-   "icon": "",
-   "tag": "游戏",
    "mirror": "",
    "lock": "",
    "vip": 0
@@ -104,5 +80,5 @@
   "note": ""
  },
  "disk": [],
- "updated": 1797309546153
+ "updated": 1797309558045
 }

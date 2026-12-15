@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "name": "闪电VPN.apk",
+   "size": "79.3 MB",
+   "url": "https://github.com/liminan147258369-tech/111/releases/download/apk-1797325754281/VPN.apk",
+   "star": false,
+   "at": 1797325776404,
+   "icon": "",
+   "tag": "其他",
+   "mirror": "",
+   "lock": "",
+   "vip": 0
+  },
+  {
    "name": "Octohide_VPN.apk",
    "size": "33.1 MB",
    "url": "https://github.com/liminan147258369-tech/111/releases/download/apk-1797322752075/Octohide_VPN.apk",
@@ -112,5 +124,5 @@
   "note": ""
  },
  "disk": [],
- "updated": 1797325088322
+ "updated": 1797325776415
 }

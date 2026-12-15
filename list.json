@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "name": "Octohide_VPN.apk",
+   "size": "33.1 MB",
+   "url": "https://github.com/liminan147258369-tech/111/releases/download/apk-1797322752075/Octohide_VPN.apk",
+   "star": false,
+   "at": 1797322764521,
+   "icon": "",
+   "tag": "其他",
+   "mirror": "",
+   "lock": "",
+   "vip": 0
+  },
+  {
    "name": "V2VPN.apk",
    "size": "8.7 MB",
    "url": "https://github.com/liminan147258369-tech/111/releases/download/apk-1797317328951/V2VPN.apk",
@@ -108,5 +120,5 @@
   "note": ""
  },
  "disk": [],
- "updated": 1797322441784
+ "updated": 1797322764537
 }

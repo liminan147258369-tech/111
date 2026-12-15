@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "name": "Han1me+.apk",
+   "size": "20.9 MB",
+   "url": "https://github.com/liminan147258369-tech/gushi-users/releases/download/apk-1797327753481/Han1me%2B.apk",
+   "star": false,
+   "at": 1797327766468,
+   "icon": "",
+   "tag": "其他",
+   "mirror": "",
+   "lock": "",
+   "vip": 0
+  },
+  {
    "name": "简So.apk",
    "size": "19.7 MB",
    "url": "https://github.com/liminan147258369-tech/gushi-users/releases/download/apk-1797327624361/So.apk",
@@ -143,5 +155,5 @@
   "note": ""
  },
  "disk": [],
- "updated": 1797327660419
+ "updated": 1797327766488
 }

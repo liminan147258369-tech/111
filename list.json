@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "name": "VPN_1111.apk",
+   "size": "5.2 MB",
+   "url": "https://github.com/liminan147258369-tech/gushi-users/releases/download/apk-1797498218084/VPN_1111.apk",
+   "star": false,
+   "at": 1797498231819,
+   "icon": "",
+   "tag": "其他",
+   "mirror": "",
+   "lock": "",
+   "vip": 0
+  },
+  {
    "name": "Viggle_AI.apk",
    "size": "242.1 MB",
    "url": "https://github.com/liminan147258369-tech/gushi-users/releases/download/apk-1797330251305/Viggle_AI.apk",
@@ -229,19 +241,5 @@
  },
  "adm": [],
  "updated": 1797498231832,
- "hidden": [
-  {
-   "name": "VPN_1111.apk",
-   "size": "5.2 MB",
-   "url": "https://github.com/liminan147258369-tech/gushi-users/releases/download/apk-1797498218084/VPN_1111.apk",
-   "star": false,
-   "at": 1797498231819,
-   "icon": "",
-   "tag": "其他",
-   "mirror": "",
-   "lock": "",
-   "vip": 0,
-   "_i": 0
-  }
- ]
+ "hidden": []
 }

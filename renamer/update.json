@@ -1,15 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "notes": "1. 背景和状态栏换成动态视频，顶栏自动避开通知栏
-2. 新增「我的作品」：改过的包都记在这，点一下直接装
-3. 新增图标生成器：输 1-2 个字选个颜色，直接生成图标换上
-4. 新增签名校验预判：提前告诉你改完会不会被它自己踢出去
-5. 新增批量改包名：应用列表开「批量改多个」，勾一串一次全改",
-  "size": 459903,
-  "url": "https://aka.doubaocdn.com/s/yGFVqv7IKu",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "size": 861311,
+  "notes": "1. 背景视频改成原生播放，网页只盖一层暗罩：文字不再发虚（上一版把视频放在网页里，整页被拖成低分辨率）
+2. 视频源升到 720p，比上一版清楚
+3. 弹出面板不再做背景模糊采样，列表字迹恢复锐利",
+  "url": "https://aka.doubaocdn.com/s/XpBTNsM9KQ",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/yGFVqv7IKu",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/yGFVqv7IKu"
+    "https://aka.doubaocdn.com/s/XpBTNsM9KQ",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/XpBTNsM9KQ"
   ]
 }

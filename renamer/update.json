@@ -1,11 +1,11 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "size": 701636,
-  "notes": "1. 生成完会直接告诉你装得上装不上：如果你手机里已经有个同名应用、而且签名不一样，会红字写明「先卸载它或换包名」，不用再装到一半才报错\n2. 新包名如果跟原包名一模一样，直接拦住并提示换一个，不再白白生成 396MB 的包\n3. 上一版的 sharedUserId 修复保留：QQ/微信这类 App 改包名时共享 ID 会跟着换",
-  "url": "https://aka.doubaocdn.com/s/z78j5cQ7ZR",
+  "notes": "1. 把共享用户 ID 的处理做死：改包名时改一次、生成后再验一次，验出残留自动再改一次，QQ/微信这类包不会再带着腾讯的共享 ID\n2. 生成结果里直接写着「实际包名」和「共享用户 ID」最终是什么值，装不上时一看就知道卡在哪\n3. 保持 4 万文件大约 2 秒的速度",
+  "url": "https://aka.doubaocdn.com/s/0MtL2iImdC",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/z78j5cQ7ZR",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/z78j5cQ7ZR"
+    "https://aka.doubaocdn.com/s/0MtL2iImdC",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/0MtL2iImdC"
   ]
 }

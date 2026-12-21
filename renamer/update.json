@@ -1,14 +1,11 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "size": 697540,
-  "notes": "1. 换了一段全新背景：深蓝液态玻璃流体，与 App 图标同调，不再发灰不发绿
-2. 画面缓慢呼吸推拉，11.5 秒无缝循环，看不出接缝
-3. 画面自下而上透蓝，边缘暗角，卡片里的字很清楚
-4. 安装包反而变小了（697KB）",
-  "url": "https://aka.doubaocdn.com/s/40U0n3W4ta",
+  "notes": "1. 大包提速：重新压缩的档位从最费时间的 9 档降到 4 档，压缩速度快 3 倍以上，体积只大 2~3%\n2. 签名关掉了没人用的 v1，只留 v2+v3，签名阶段省掉一大半时间\n3. 进度条不再长时间不动：重打包阶段按文件数一格一格走，能看到「重打包 320/1850」，不再像卡死\n4. 超过 40MB 的包会先提示大概要多少秒，心里有数\n5. 读写缓冲加大到 1MB，抄文件更快",
+  "url": "https://aka.doubaocdn.com/s/onfWsOvRdC",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/40U0n3W4ta",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/40U0n3W4ta"
+    "https://aka.doubaocdn.com/s/onfWsOvRdC",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/onfWsOvRdC"
   ]
 }

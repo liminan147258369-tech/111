@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.1",
   "size": 701636,
-  "notes": "1. 把共享用户 ID 的处理做死：改包名时改一次、生成后再验一次，验出残留自动再改一次，QQ/微信这类包不会再带着腾讯的共享 ID\n2. 生成结果里直接写着「实际包名」和「共享用户 ID」最终是什么值，装不上时一看就知道卡在哪\n3. 保持 4 万文件大约 2 秒的速度",
-  "url": "https://aka.doubaocdn.com/s/0MtL2iImdC",
+  "notes": "1. 找到真正装不上的原因了：QQ 自己在清单里声明了一堆自定义权限（com.tencent.mobileqq.permission.* 这类），这些名字在系统里是全局唯一的，手机里原 QQ 占着，签名又不同，所以报「权限冲突」\n2. 现在改包名时把这些权限名、以及 provider 的 authorities 一起搬到新包名下，不再和原 App 撞名\n3. 清单里用到的这些权限也会同步改，不会出现权限丢失\n4. 上一版的结果回显保留：能看到实际包名和共享用户 ID",
+  "url": "https://aka.doubaocdn.com/s/lBY7723ZLl",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/0MtL2iImdC",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/0MtL2iImdC"
+    "https://aka.doubaocdn.com/s/lBY7723ZLl",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/lBY7723ZLl"
   ]
 }

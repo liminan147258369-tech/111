@@ -48,12 +48,20 @@ jobs:
           cfg = json.load(open('renamer/fetch.json'))
           vc = cfg['versionCode']
           repo = os.environ['GITHUB_REPOSITORY']
+          origin = cfg['url']
+          rel = f"https://github.com/{repo}/releases/download/renamer-{vc}/app.apk"
+          # 第一优先用发布时给的直链（国内 CDN，最快），后面用加速代理和官方地址兜底
+          mirrors = []
+          for u in (origin, f"https://gh-proxy.com/{rel}", rel):
+              if u and u not in mirrors:
+                  mirrors.append(u)
           data = {
               "versionCode": vc,
               "versionName": cfg['versionName'],
               "notes": cfg.get('notes', ''),
               "size": cfg.get('size', 0),
-              "url": f"https://github.com/{repo}/releases/download/renamer-{vc}/app.apk"
+              "url": mirrors[0],
+              "mirrors": mirrors,
           }
           json.dump(data, open('renamer/update.json', 'w'), ensure_ascii=False, indent=2)
           print(open('renamer/update.json').read())

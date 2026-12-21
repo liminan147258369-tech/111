@@ -1,0 +1,65 @@
+name: renamer-fetch-apk
+on:
+  push:
+    paths:
+      - 'renamer/fetch.json'
+  workflow_dispatch:
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read config
+        run: |
+          set -e
+          cat renamer/fetch.json
+          echo "VN=$(jq -r '.versionName' renamer/fetch.json)" >> $GITHUB_ENV
+          echo "VC=$(jq -r '.versionCode' renamer/fetch.json)" >> $GITHUB_ENV
+          echo "AU=$(jq -r '.url' renamer/fetch.json)" >> $GITHUB_ENV
+
+      - name: Download apk
+        run: |
+          set -e
+          curl -fL --retry 4 --retry-delay 2 -o app.apk "$AU"
+          ls -la app.apk
+          md5sum app.apk
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          TAG="renamer-$VC"
+          gh release delete "$TAG" --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
+          gh release create "$TAG" app.apk \
+            --title "改包名 v$VN" \
+            --notes "自动发布：v$VN (code $VC)" \
+            -R "$GITHUB_REPOSITORY"
+
+      - name: Update update.json
+        run: |
+          set -e
+          python3 - <<'PY'
+          import json, os
+          cfg = json.load(open('renamer/fetch.json'))
+          vc = cfg['versionCode']
+          repo = os.environ['GITHUB_REPOSITORY']
+          data = {
+              "versionCode": vc,
+              "versionName": cfg['versionName'],
+              "notes": cfg.get('notes', ''),
+              "size": cfg.get('size', 0),
+              "url": f"https://github.com/{repo}/releases/download/renamer-{vc}/app.apk"
+          }
+          json.dump(data, open('renamer/update.json', 'w'), ensure_ascii=False, indent=2)
+          print(open('renamer/update.json').read())
+          PY
+          git config user.name "renamer-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add renamer/update.json
+          git commit -m "renamer: update.json -> v$VN" || true
+          git push

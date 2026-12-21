@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4",
+  "notes": "1. 支持插到手机里已安装的应用直接改包名\n2. 应用商店分包安装的应用会自动合并\n3. 新增「检查更新」，以后点一下就能升级",
+  "size": 300096,
+  "url": "https://github.com/liminan147258369-tech/111/releases/download/renamer-5/app.apk"
+}

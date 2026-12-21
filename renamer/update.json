@@ -1,11 +1,11 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "size": 701636,
-  "notes": "1. 换了解包重打包的老办法：现在直接搬运原包的压缩数据块，4 万个文件的大包也从几分钟变成几秒\n2. 只有清单和图标会重新压，其余文件一个字节都不动，所以体积和原包一模一样，不再变大\n3. 进度不再一格一格磨：搬运阶段条数飞快往上跑，不会再像卡死\n4. 顺手修了 zip 结构的一个兼容小问题，装完更稳",
-  "url": "https://aka.doubaocdn.com/s/7VyDgw96M0",
+  "notes": "1. 「对齐」那一步彻底没了：以前改完包要把整个包再重写一遍才能对齐，现在边搬边对齐，一次搞定\n2. 4 万个文件的大包全程大概 2 秒，不再是几分钟\n3. 体积只多几 KB（对齐用的填充），压缩率跟原包一致\n4. 修好 zip 结构的一个兼容小问题，安装更稳",
+  "url": "https://aka.doubaocdn.com/s/0JCZdODf66",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/7VyDgw96M0",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/7VyDgw96M0"
+    "https://aka.doubaocdn.com/s/0JCZdODf66",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/0JCZdODf66"
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "1. 修好了「检查更新」的更新源，以后我在后台发布，你点一下就能升\n2. 应用商店分包安装的应用会自动合并成一个包\n3. 选到会校验包名的应用时提前提醒",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "1. 风险识别重写：只按清单里真实声明的东西判断，不再因为出现「vpn」字样就提示 VPN\n2. 新增自动评级：可以改 / 基本能改 / 大概率打不开，并说明原因\n3. 新增加固检测：加了壳的包直接告诉你改完会闪退，不用白试\n4. 修好了包名输入框长包名显示不全的问题",
   "size": 304192,
-  "url": "https://github.com/liminan147258369-tech/111/releases/download/renamer-6/app.apk"
+  "url": "https://github.com/liminan147258369-tech/111/releases/download/renamer-7/app.apk"
 }

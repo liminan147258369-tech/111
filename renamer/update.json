@@ -1,12 +1,14 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "size": 902340,
-  "notes": "1. 修好背景视频不显示：页面自身的底色把原生视频层盖住了，现在页面完全透明
-2. 加了一张同画面的静帧打底：视频起播前或机器解不了码时也不会是纯黑",
-  "url": "https://aka.doubaocdn.com/s/4cXfUrNtDJ",
+  "notes": "1. 关掉三团紫色光晕：之前叠在视频上的彩色光斑把画面染成蓝紫，现在视频是原色
+2. 暗罩只留顶部和底部两条，中间画面直接露出来
+3. 卡片改成纯色深玻璃：手机上不再做背景模糊采样，字迹更清楚
+4. 面板、列表、输入框同步调整",
+  "url": "https://aka.doubaocdn.com/s/lbZA4Uo0L4",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/4cXfUrNtDJ",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/4cXfUrNtDJ"
+    "https://aka.doubaocdn.com/s/lbZA4Uo0L4",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/lbZA4Uo0L4"
   ]
 }

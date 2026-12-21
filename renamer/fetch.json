@@ -1,7 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "size": 308288,
-  "notes": "1. 下载改走国内 CDN，一般是秒级；CDN 不行会自动换 GitHub 加速通道\n2. 更新清单本地缓存，打开软件就能直接出「发现新版本」，不用等网络\n3. 检测不再弹全屏转圈，1 秒内出结果就直接出横幅",
-  "url": "https://aka.doubaocdn.com/s/g8pZCmkqDY"
+  "versionCode": 11,
+  "versionName": "2.0",
+  "size": 459903,
+  "notes": "1. 新增「我的作品」：改过的包都记在这，点一下直接装，不用再去文件管理器翻
+2. 新增图标生成器：输入 1-2 个字选个颜色，直接生成圆角图标换上去
+3. 新增签名校验预判：扫描 dex 里有没有 getPackageInfo(GET_SIGNATURES)，提前告诉你改完会不会被它自己踢出去
+4. 新增批量改包名：应用列表里开「批量改多个」，勾一串应用一次全改
+5. 背景和状态栏换成动态视频，顶部内容自动避开状态栏",
+  "url": "https://aka.doubaocdn.com/s/yGFVqv7IKu"
 }

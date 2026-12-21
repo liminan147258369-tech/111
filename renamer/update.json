@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
+  "versionCode": 27,
+  "versionName": "3.6",
   "size": 705732,
-  "notes": "1. 真凶抓到了：QQ 里有一个 provider 叫 qq.favorites，它不带包名，所以前几版按包名替换永远改不到它，系统每次都报「provider 名字已被 com.tencent.mobileqq 占用」\n2. 现在不管 provider 名字长什么样，一律搛到新包名下面（qq.favorites → 你的新包名.qq.favorites），彻底不撞名\n3. 一个 provider 有多个名字的情况也逐个处理\n4. 生成时依旧会把重名项列出来，装失败也会写在卡下面",
-  "url": "https://aka.doubaocdn.com/s/gmTLSmRpVa",
+  "notes": "1. 安装方式换回最稳的那条：点「安装试试」直接调系统安装器，跟你自己点开 APK 装一模一样，不再绕 PackageInstaller 那层（那层在 vivo 上容易卡在「正在安装」）\n2. 想看装不上的真实原因，新加一个「看装不上的原因」按钮，才走诊断模式\n3. provider 短名（qq.favorites）、权限名、共享 ID 的修复全保留",
+  "url": "https://aka.doubaocdn.com/s/yCJaQ95Kx3",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/gmTLSmRpVa",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/gmTLSmRpVa"
+    "https://aka.doubaocdn.com/s/yCJaQ95Kx3",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/yCJaQ95Kx3"
   ]
 }

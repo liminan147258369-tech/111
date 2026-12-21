@@ -1,12 +1,15 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "notes": "1. 下载改走国内 CDN，一般是秒级；CDN 不行会自动换 GitHub 加速通道\n2. 更新清单本地缓存，打开软件就能直接出「发现新版本」，不用等网络\n3. 检测不再弹全屏转圈，1 秒内出结果就直接出横幅",
-  "size": 308288,
-  "url": "https://aka.doubaocdn.com/s/g8pZCmkqDY",
+  "versionCode": 11,
+  "versionName": "2.0",
+  "notes": "1. 背景和状态栏换成动态视频，顶栏自动避开通知栏
+2. 新增「我的作品」：改过的包都记在这，点一下直接装
+3. 新增图标生成器：输 1-2 个字选个颜色，直接生成图标换上
+4. 新增签名校验预判：提前告诉你改完会不会被它自己踢出去
+5. 新增批量改包名：应用列表开「批量改多个」，勾一串一次全改",
+  "size": 459903,
+  "url": "https://aka.doubaocdn.com/s/yGFVqv7IKu",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/g8pZCmkqDY",
-    "https://gh-proxy.com/https://github.com/liminan147258369-tech/111/releases/download/renamer-10/app.apk",
-    "https://github.com/liminan147258369-tech/111/releases/download/renamer-10/app.apk"
+    "https://aka.doubaocdn.com/s/yGFVqv7IKu",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/yGFVqv7IKu"
   ]
 }

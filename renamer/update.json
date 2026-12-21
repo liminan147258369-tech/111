@@ -1,13 +1,12 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "size": 861311,
-  "notes": "1. 背景视频改成原生播放，网页只盖一层暗罩：文字不再发虚（上一版把视频放在网页里，整页被拖成低分辨率）
-2. 视频源升到 720p，比上一版清楚
-3. 弹出面板不再做背景模糊采样，列表字迹恢复锐利",
-  "url": "https://aka.doubaocdn.com/s/XpBTNsM9KQ",
+  "versionCode": 13,
+  "versionName": "2.2",
+  "size": 902340,
+  "notes": "1. 修好背景视频不显示：页面自身的底色把原生视频层盖住了，现在页面完全透明
+2. 加了一张同画面的静帧打底：视频起播前或机器解不了码时也不会是纯黑",
+  "url": "https://aka.doubaocdn.com/s/4cXfUrNtDJ",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/XpBTNsM9KQ",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/XpBTNsM9KQ"
+    "https://aka.doubaocdn.com/s/4cXfUrNtDJ",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/4cXfUrNtDJ"
   ]
 }

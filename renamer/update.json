@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "1. 风险识别重写：只按清单里真实声明的东西判断，不再因为出现「vpn」字样就提示 VPN\n2. 新增自动评级：可以改 / 基本能改 / 大概率打不开，并说明原因\n3. 新增加固检测：加了壳的包直接告诉你改完会闪退，不用白试\n4. 修好了包名输入框长包名显示不全的问题",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "1. 打开软件就自动查新版，有更新会在标题下面直接出一条「发现新版本」的横条，点「更新」就装\n2. 从后台切回来自动复查（同一版本 10 分钟内只查一次）\n3. 底部「检查更新」还能手动点，用于想立刻确认的情况",
   "size": 304192,
-  "url": "https://github.com/liminan147258369-tech/111/releases/download/renamer-7/app.apk"
+  "url": "https://github.com/liminan147258369-tech/111/releases/download/renamer-8/app.apk"
 }

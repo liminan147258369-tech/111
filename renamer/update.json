@@ -1,11 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "size": 701636,
-  "notes": "1. 「对齐」那一步彻底没了：以前改完包要把整个包再重写一遍才能对齐，现在边搬边对齐，一次搞定\n2. 4 万个文件的大包全程大概 2 秒，不再是几分钟\n3. 体积只多几 KB（对齐用的填充），压缩率跟原包一致\n4. 修好 zip 结构的一个兼容小问题，安装更稳",
-  "url": "https://aka.doubaocdn.com/s/0JCZdODf66",
+  "notes": "1. 修好「软件包与现有软件包存在冲突」装不上的问题：QQ/微信这类 App 里写着一个共享用户 ID（sharedUserId），以前没改，系统就当成跟原 App 抢同一个身份。现在改包名时它会跟着换\n2. 如果你之前改过的包装不上，用这版重新改一次就能装\n3. 保持上一版的提速：4 万文件大约 2 秒",
+  "url": "https://aka.doubaocdn.com/s/i14Mycjb04",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/0JCZdODf66",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/0JCZdODf66"
+    "https://aka.doubaocdn.com/s/i14Mycjb04",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/i14Mycjb04"
   ]
 }

@@ -1,7 +1,12 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "1. 打开软件就自动查新版，有更新会在标题下面直接出一条「发现新版本」的横条，点「更新」就装\n2. 从后台切回来自动复查（同一版本 10 分钟内只查一次）\n3. 底部「检查更新」还能手动点，用于想立刻确认的情况",
-  "size": 304192,
-  "url": "https://github.com/liminan147258369-tech/111/releases/download/renamer-8/app.apk"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "1. 下载改走国内 CDN，一般是秒级；CDN 不行会自动换 GitHub 加速通道\n2. 更新清单本地缓存，打开软件就能直接出「发现新版本」，不用等网络\n3. 检测不再弹全屏转圈，1 秒内出结果就直接出横幅",
+  "size": 308288,
+  "url": "https://aka.doubaocdn.com/s/g8pZCmkqDY",
+  "mirrors": [
+    "https://aka.doubaocdn.com/s/g8pZCmkqDY",
+    "https://gh-proxy.com/https://github.com/liminan147258369-tech/111/releases/download/renamer-10/app.apk",
+    "https://github.com/liminan147258369-tech/111/releases/download/renamer-10/app.apk"
+  ]
 }

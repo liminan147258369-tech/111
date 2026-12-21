@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "size": 701632,
-  "notes": "1. 生成完当场拿新包去手机里比对：包名、每一个自定义权限名、每一个 provider 名字，只要跟手机里某个应用重名，直接列在结果卡上，写清楚被谁占着\n2. 不用等安装失败再猜，生成完就知道能不能装\n3. 安装弹窗、失败原因翻译都保留",
-  "url": "https://aka.doubaocdn.com/s/6C6MOKKbAj",
+  "versionCode": 26,
+  "versionName": "3.5",
+  "size": 705732,
+  "notes": "1. 真凶抓到了：QQ 里有一个 provider 叫 qq.favorites，它不带包名，所以前几版按包名替换永远改不到它，系统每次都报「provider 名字已被 com.tencent.mobileqq 占用」\n2. 现在不管 provider 名字长什么样，一律搛到新包名下面（qq.favorites → 你的新包名.qq.favorites），彻底不撞名\n3. 一个 provider 有多个名字的情况也逐个处理\n4. 生成时依旧会把重名项列出来，装失败也会写在卡下面",
+  "url": "https://aka.doubaocdn.com/s/gmTLSmRpVa",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/6C6MOKKbAj",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/6C6MOKKbAj"
+    "https://aka.doubaocdn.com/s/gmTLSmRpVa",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/gmTLSmRpVa"
   ]
 }

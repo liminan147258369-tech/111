@@ -1,11 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "size": 697540,
-  "notes": "1. 大包提速：重新压缩的档位从最费时间的 9 档降到 4 档，压缩速度快 3 倍以上，体积只大 2~3%\n2. 签名关掉了没人用的 v1，只留 v2+v3，签名阶段省掉一大半时间\n3. 进度条不再长时间不动：重打包阶段按文件数一格一格走，能看到「重打包 320/1850」，不再像卡死\n4. 超过 40MB 的包会先提示大概要多少秒，心里有数\n5. 读写缓冲加大到 1MB，抄文件更快",
-  "url": "https://aka.doubaocdn.com/s/onfWsOvRdC",
+  "versionCode": 17,
+  "versionName": "2.6",
+  "size": 701636,
+  "notes": "1. 换了解包重打包的老办法：现在直接搬运原包的压缩数据块，4 万个文件的大包也从几分钟变成几秒\n2. 只有清单和图标会重新压，其余文件一个字节都不动，所以体积和原包一模一样，不再变大\n3. 进度不再一格一格磨：搬运阶段条数飞快往上跑，不会再像卡死\n4. 顺手修了 zip 结构的一个兼容小问题，装完更稳",
+  "url": "https://aka.doubaocdn.com/s/7VyDgw96M0",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/onfWsOvRdC",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/onfWsOvRdC"
+    "https://aka.doubaocdn.com/s/7VyDgw96M0",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/7VyDgw96M0"
   ]
 }

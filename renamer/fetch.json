@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "size": 308288,
-  "notes": "1. 更新源改成 6 个地址同时抢，国内能通的 jsDelivr / GitHub 加速排在前面，1 秒多就能拿到版本信息\n2. 下载也走加速通道，装之前验签名，走代理也不会被换包\n3. 启动自动查、切回前台自动复查、顶部出横幅，全套都在",
-  "url": "https://github.com/liminan147258369-tech/111/releases/download/renamer-9/app.apk"
+  "notes": "1. 下载改走国内 CDN，一般是秒级；CDN 不行会自动换 GitHub 加速通道\n2. 更新清单本地缓存，打开软件就能直接出「发现新版本」，不用等网络\n3. 检测不再弹全屏转圈，1 秒内出结果就直接出横幅",
+  "url": "https://aka.doubaocdn.com/s/g8pZCmkqDY"
 }

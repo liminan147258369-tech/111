@@ -1,11 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
-  "size": 701636,
-  "notes": "1. 修好了「点安装没反应、系统弹窗不出来」：系统说「等你确认」时，那个确认界面得由 App 自己拉起来，上一版漏了这一步\n2. 现在点「安装试试」会直接弹出系统的安装界面，你在那里点安装就行\n3. 装不上时原因依旧写在结果卡底部",
-  "url": "https://aka.doubaocdn.com/s/s2cO4FhgKV",
+  "versionCode": 25,
+  "versionName": "3.4",
+  "size": 701632,
+  "notes": "1. 生成完当场拿新包去手机里比对：包名、每一个自定义权限名、每一个 provider 名字，只要跟手机里某个应用重名，直接列在结果卡上，写清楚被谁占着\n2. 不用等安装失败再猜，生成完就知道能不能装\n3. 安装弹窗、失败原因翻译都保留",
+  "url": "https://aka.doubaocdn.com/s/6C6MOKKbAj",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/s2cO4FhgKV",
-    "https://gh-proxy.com/https://aka.doubaocdn.com/s/s2cO4FhgKV"
+    "https://aka.doubaocdn.com/s/6C6MOKKbAj",
+    "https://gh-proxy.com/https://aka.doubaocdn.com/s/6C6MOKKbAj"
   ]
 }
